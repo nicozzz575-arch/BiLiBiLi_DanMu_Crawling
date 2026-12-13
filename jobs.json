@@ -5,14 +5,15 @@
    "id": "j49074873087",
    "title": "弹幕抓取",
    "mode": "history+monitor",
-   "status": "running",
-   "lastRun": 49074873087,
+   "status": "failed",
+   "message": "8df651ec0a0eb73b32c13294a01e943d797ed6bad6f40615: 无法识别的链接",
    "stateRun": 49074873087,
+   "lastRun": 49074873087,
    "items": 0,
    "danmaku": 0,
    "deleted": 0,
    "createdAt": 1797141944188,
-   "updatedAt": 1797142364265
+   "updatedAt": 1797142367077
   }
  }
 }
