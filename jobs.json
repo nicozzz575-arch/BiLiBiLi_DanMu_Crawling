@@ -17,15 +17,18 @@
   },
   "j49075831041": {
    "id": "j49075831041",
-   "title": "弹幕抓取",
+   "title": "把棉花种到世界第一，就是最好的回答 (1P)",
    "mode": "history+monitor",
-   "status": "running",
+   "status": "monitoring",
+   "message": "历史已完成, 已建立实时监听基线",
+   "stateRun": 49075831041,
    "lastRun": 49075831041,
-   "items": 0,
-   "danmaku": 0,
+   "nextAt": 1797144981,
+   "items": 1,
+   "danmaku": 5144,
    "deleted": 0,
    "createdAt": 1797142634598,
-   "updatedAt": 1797142699460
+   "updatedAt": 1797142742208
   }
  }
 }
